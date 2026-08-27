@@ -71,7 +71,7 @@ const ContactSection = () => {
                         {/* Email */}
                         <div className="hidden md:block">
                             <p className="text-gray-400 text-sm mb-2">Email:</p>
-                            <p className="text-xl tracking-wide">leesharkofficial@gmail.com</p>
+                            <p className="text-xl tracking-wide">suman.tmg9@gmail.com</p>
                         </div>
 
                         {/* Phone */}

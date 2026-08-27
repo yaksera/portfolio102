@@ -12,7 +12,8 @@ const toolsSkills = ["Git", "GitHub", "Docker", "Postman", "VS Code", "CI/CD"];
 
 const aboutWords = [
   { text: "Hey," }, { text: "I'm" },
-  { text: "Leeshark.", className: "font-bold text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400" },
+  { text: "Suman", className: "font-bold text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400" },
+  { text: "Yonjan.", className: "font-bold text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400" },
   { text: "An" }, { text: "enthusiastic" }, { text: "AI" }, { text: "full-stack" }, { text: "developer" }, { text: "who" }, { text: "loves" }, { text: "to" }, { text: "build" }, { text: "state-of-the-art" }, { text: "web" }, { text: "and" }, { text: "mobile" }, { text: "applications." },
   { text: "I" }, { text: "love" }, { text: "turning" }, { text: "concepts" }, { text: "into" }, { text: "scalable" }, { text: "products" }, { text: "using" }, { text: "tech" }, { text: "stack" }, { text: "like" },
   { text: "React,", className: "text-white font-medium" },

@@ -21,8 +21,8 @@ const Footer = () => {
           <div className="flex flex-col gap-6 w-full md:w-auto">
             <div>
               <p className="text-gray-400 text-sm mb-2">Connect with me</p>
-              <a href="mailto:leesharkofficial@gmail.com" className="text-xl md:text-5xl font-medium hover:text-gray-300 transition-colors break-words">
-                leesharkofficial@gmail.com
+              <a href="mailto:suman.tmg9@gmail.com" className="text-xl md:text-5xl font-medium hover:text-gray-300 transition-colors break-words">
+                suman.tmg9@gmail.com
               </a>
             </div>
 
@@ -56,13 +56,13 @@ const Footer = () => {
         {/* Huge Text Section */}
         <div className="w-full text-center flex-1 flex items-center justify-center min-h-0">
           <h1 className="text-[12vw] font-bold leading-none tracking-tighter" style={{ fontFamily: 'Inter, sans-serif' }}>
-            LEESHARK
+            SUMAN YONJAN
           </h1>
         </div>
 
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center text-xs text-gray-400 mt-auto pt-6">
-          <p>© {new Date().getFullYear()} Leeshark. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} Suman Yonjan. All Rights Reserved.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Privacy policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms and conditions</a>

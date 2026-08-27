@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import centerImage from '../assets/hero_assets/hero_center.png';
 
 const Hero = ({ onPreloadComplete }) => {
-  const [text, setText] = useState('LEESHARK');
+  const [text, setText] = useState('SUMAN');
   const containerRef = useRef(null);
   const textRef = useRef(null);
   const subtitleRef = useRef(null);
@@ -16,7 +16,7 @@ const Hero = ({ onPreloadComplete }) => {
     document.body.style.overflow = 'hidden';
 
     const target = "PORTFOLIO";
-    const start = "LEESHARK";
+    const start = "SUMAN";
     let iterations = 0;
     let intervalId;
     let timeoutId;
